@@ -25,6 +25,26 @@
 
 #  Books
 
+lacour_chemrxiv_2026:
+  key: lacour_chemrxiv_2026
+  title: "LearnM8: A Simple and Modular Molecular Active Learning Framework for any Oracle"
+  authors:
+    - lacour.antoine
+    - maximilian.baehr
+    - andrea.volkamer
+  journal: "ChemRxiv"
+  volume: "2026"
+  number: ""
+  pages: ""
+  year: 2026
+  date: "2026-11-09"
+  doi: "10.26434/chemrxiv.15011895/v1"
+  image: ""
+  pdf: "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15011895/v1"
+  kind: article
+  category: "preprint"
+
+
 kramer_chemrxiv_2026:
   key: kramer_chemrxiv_2026
   title: "Active Learning for Fragment-Based Kinase Inhibitor Discovery using Docking"
