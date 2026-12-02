@@ -35,8 +35,7 @@ We are also working together on campus to advance the field of rational drug dis
 
 </div>
 
-<div class="image">
-    
+<div class="image">   
     <!-- Christmas 2026 – switch back to the line below after the holidays -->
     <!-- <img src="/images/Prof_Volkamer_91114.png" alt="Volkamer Lab" style="width: 110%; height: 70%; margin-left: -10%;" />-->
     <img src="/images/Volkamer_Lab_Christmas_2026.jpg"
