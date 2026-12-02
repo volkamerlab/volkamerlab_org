@@ -35,11 +35,16 @@ We are also working together on campus to advance the field of rational drug dis
 
 </div>
 
-<div class="image">   
-    <!-- Christmas 2026 – switch back to the line below after the holidays -->
+<style>
+    #banner .image.seasonal img { width: auto; max-width: 100%; height: auto; max-height: 85vh; margin: 0 auto; }
+    @media screen and (orientation: portrait) {
+    #banner .image.seasonal { height: auto; max-height: none; min-height: 0; }
+    #banner .image.seasonal img { max-height: 70vh; }
+    }
+</style>
+<div class="image seasonal">
+    <!-- Christmas 2026 – switch back to the line below after the holidays (also delete seasonal above) -->
     <!-- <img src="/images/Prof_Volkamer_91114.png" alt="Volkamer Lab" style="width: 110%; height: 70%; margin-left: -10%;" />-->
-    <img src="/images/Volkamer_Lab_Christmas_2026_star.png"
-         alt="Merry Christmas and Happy New Year from the Volkamer Lab"
-         style="width: 110%; height: 70%; margin-left: -10%;"/>
-</div>  
+    <img src="/images/Volkamer_Lab_Christmas_2026_star.png" alt="Merry Christmas and Happy New Year from the Volkamer Lab" />
+</div> 
 
