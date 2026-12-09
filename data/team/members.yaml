@@ -459,6 +459,20 @@
     - icon: github
       text: GitHub
       url: https://github.com/BLakshana
+
+- name: Ana Shikhiashvili
+  key: ana.shikhiashvili
+  role: Master student, Bioinformatics (UdS)
+  status: studentmember
+  project: "Adapting Foldseek for sequence-order-independent comparison of binding pockets"
+  image: /images/team/anashikhiashvili.jpg
+  links:
+    - icon: envelope
+      text: ansh00004@stud.uni-saarland.de
+      url: mailto:ansh00004@stud.uni-saarland.de
+    - icon: github
+      text: GitHub
+      url: https://github.com/ansh00004
 # --ALUMNI--
 
 # --2026--
