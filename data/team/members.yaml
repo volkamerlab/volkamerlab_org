@@ -462,11 +462,9 @@
 
 - name: Ana Shikhiashvili
   key: ana.shikhiashvili
-  role: Master student, Bioinformatics (UdS)
+  role: Master student, Bioinformatics (UdS, co-supervised by <a href="https://www.rahmannlab.de/">Prof. Dr. Sven Rahmann</a>)
   status: studentmember
   project: "Sequence-order-independent comparison of binding pockets"
-  contact_link: https://www.rahmannlab.de/index.html
-  contact_text: co-supervised by Prof. Dr. Sven Rahmann
   image: /images/team/anashikhiashvili.jpg
   links:
     - icon: envelope
