@@ -25,6 +25,31 @@
 
 #  Books
 
+
+herrmann_biorxiv_2026:
+  key: herrmann_biorxiv_2026
+  title: "A Decade in Anti-Cancer Drug Sensitivity Prediction: An in-depth Analysis of Published Deep Learning Models"
+  authors:
+    - lutz.herrmann
+    - lisamarie.rolli
+    - Lea Eckhart
+    - zyad.barghouth
+    - Tim Beissbarth
+    - andrea.volkamer
+    - Kerstin Lenhof
+  journal: "BioRxiv"
+  volume: "2026"
+  number: ""
+  pages: ""
+  year: 2026
+  date: "2026-12-16"
+  doi: "10.64898/2026.12.14.773927"
+  image: ""
+  pdf: "https://www.biorxiv.org/content/10.64898/2026.12.14.773927v1.full.pdf"
+  kind: article
+  category: "preprint"
+
+
 lacour_chemrxiv_2026:
   key: lacour_chemrxiv_2026
   title: "LearnM8: A Simple and Modular Molecular Active Learning Framework for any Oracle"
